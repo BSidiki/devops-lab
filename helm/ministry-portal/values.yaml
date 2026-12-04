@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: ministry-portal
-  tag: "ci"
+  tag: "cr001-df1b6a1"
   pullPolicy: Never
 containerPort: 8000
 service:
